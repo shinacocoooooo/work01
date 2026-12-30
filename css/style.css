@@ -1,0 +1,177 @@
+@charset "UTF-8";
+/* CSS Document */
+body{
+    font-size: 14px!important;
+    background: #573F1C;
+    color: #fff
+}
+.page-width {
+	max-width: 160rem;
+	margin: 0 auto;
+	padding-left: 1.9rem;
+	padding-right: 1.9rem;
+	width: 100%
+}
+@media (min-width: 48em) {
+	.page-width {
+		padding-left: 5rem;
+		padding-right: 5rem
+	}
+}
+@media (min-width: 64em) {
+	.page-width {
+		padding-left: 7rem;
+		padding-right: 7rem
+	}
+}
+.h2{
+    text-align: center
+}
+p{
+	font-size: 1rem;
+	font-family: 'Zen Maru Gothic', serif;
+}
+.section-bottom{
+    padding-bottom: 10rem
+}
+.section__container{
+    padding-top: 10rem;
+    padding-bottom: 10rem
+}
+@media(max-width: 37.5em) {
+	.section__container{
+    padding-top: 5rem;
+    padding-bottom: 5rem
+}
+}
+#loading{
+  background-color: #F9FAE0;
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	display: grid;
+	place-items: center
+}
+@media(max-width: 37.5em) {
+  #loading img{
+    width: 100%;
+  }
+}
+.oyatsushindan-btn{  
+    position: fixed;
+	right: 40px;
+    bottom: 40px;
+    z-index: 9998;
+    }
+
+@media(max-width: 37.5em) {
+	.oyatsushindan-btn{  
+   width: 20vw
+    }
+}
+.oyatsushindan-btn.btn-animation.is-animated {
+  animation: btn-animation 2s ease-in-out infinite;
+}
+
+@keyframes btn-animation {
+  0%  {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  15% {
+    transform: scale(0.98, 0.9) translate(0, 5px);
+  }
+  30% {
+    transform: scale(1.02, 1.0) translate(0, 8px);
+  }
+  50% {transform: scale(0.98, 1.05) translate(0, -8px);
+  }
+  70% {
+    transform: scale(1.0, 0.9) translate(0, 5px);
+  }
+  100% {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  0%, 100% {
+    opacity: 1;
+  }
+}
+
+.oyatsushindan-btn img{
+    width: 10vw;
+    height: 10vw;
+    border-radius: 1.5rem;
+}
+@media (max-width: 37.5em) {
+	.oyatsushindan-btn img{
+		width: 20vw;
+		height: 20vw
+	}
+}
+.logo-stamp{
+	width: 45%
+}
+@media(max-width: 48em) {
+	.logo-stamp{
+		width: 90%;
+	}
+}
+.btn-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 5rem;
+}
+.btn-otameshi{
+    width: 600px;
+    height: auto;
+    background-size: contain;
+    cursor: pointer;
+	outline: none;
+    transition: transform 0.3s ease;
+    z-index: 100
+}
+@media(min-width: 37.5em) and (max-width: 48em) {
+	.btn-otameshi{
+		width: 600px;
+	}
+}
+@media(max-width: 37.5em) {
+	.btn-otameshi{
+		width: 100vw
+	}
+}
+ .btn-otameshi img:active {
+    transform: scale(0.95); 
+  }
+
+.btn-teikibin{
+    width: 600px;
+    height: auto;
+    background-size: contain;
+    cursor: pointer;
+	outline: none;
+    transition: transform 0.3s ease;
+    z-index: 100;
+}
+@media (min-width: 37.5em) and (max-width: 48rem){
+	.btn-teikibin{
+		width: 600px;
+	}
+}
+@media(max-width: 37.5em) {
+	.btn-teikibin{
+		width: 100vw
+	}
+}
+.btn-teikibin img:active {
+    transform: scale(0.95) 
+  }
+.under-line{
+    display: inline-block;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-decoration-color: #e93f1c;
+    text-underline-offset: 0.25rem;
+    text-decoration-thickness: 13%;
+}
